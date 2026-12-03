@@ -1,0 +1,6 @@
+specimen_id,primary_category,fluid,priority,analyte_count,charttime
+990001,Chemistry,Blood,STAT,12,2026-12-01 05:45:00
+990002,Hematology,Blood,STAT,8,2026-12-01 06:10:00
+990003,Blood Gas,Blood,STAT,4,2026-12-01 06:20:00
+990004,Chemistry,Blood,ROUTINE,14,2026-12-01 13:30:00
+990005,Hematology,Blood,ROUTINE,6,2026-12-01 15:15:00

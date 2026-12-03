@@ -1,0 +1,13 @@
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local & Streamlit secrets (NEVER commit secrets!)
+.env
+.streamlit/secrets.toml
+
+# Raw downloaded external archives (re-downloadable via run_pipeline.py)
+data/
+.DS_Store

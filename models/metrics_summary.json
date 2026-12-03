@@ -1,0 +1,105 @@
+{
+  "split_timestamp_utc": "2026-11-08 00:00:00+00:00",
+  "cold_chain_4h_forecast": {
+    "baseline_mae": 0.6678,
+    "model_mae": 0.5982,
+    "mae_reduction_pct": 10.42,
+    "baseline_rmse": 1.0331,
+    "model_rmse": 0.8955,
+    "rmse_reduction_pct": 13.32,
+    "cv_mean_rmse_reduction_pct": 22.46,
+    "disturbance_subset": {
+      "baseline_mae": 0.9966,
+      "model_mae": 0.8654,
+      "mae_reduction_pct": 13.16,
+      "baseline_rmse": 1.3532,
+      "model_rmse": 1.1723,
+      "rmse_reduction_pct": 13.37
+    },
+    "top_features": {
+      "door_seconds_roll_1h": 0.3802,
+      "temp_deviation_c": 0.2105,
+      "roll_offset_6h": 0.0741,
+      "hour_cos": 0.0561,
+      "hour_sin": 0.0516,
+      "roll_offset_2h": 0.0498
+    }
+  },
+  "cold_chain_anomaly_detection": {
+    "frz_ult_01_first_sustained_anomaly_utc": "2026-11-11 15:30:00+00:00",
+    "frz_ult_01_first_gmp_breach_utc": "2026-11-22 16:00:00+00:00",
+    "early_warning_lead_time_hours": 264.5,
+    "early_warning_lead_time_days": 11.02,
+    "healthy_control_false_positive_pct": 0.33
+  },
+  "clinical_tat_2h_forecast": {
+    "baseline_mae": 7.6041,
+    "model_mae": 5.4012,
+    "mae_reduction_pct": 28.97,
+    "baseline_rmse": 14.7323,
+    "model_rmse": 10.8887,
+    "rmse_reduction_pct": 26.09,
+    "cv_mean_rmse_reduction_pct": 28.67,
+    "by_analyzer": {
+      "CHEM-ANZ-01": {
+        "baseline_mae": 12.7602,
+        "model_mae": 8.8566,
+        "mae_reduction_pct": 30.59,
+        "baseline_rmse": 18.9583,
+        "model_rmse": 14.6295,
+        "rmse_reduction_pct": 22.83
+      },
+      "HEMA-ANZ-01": {
+        "baseline_mae": 1.8476,
+        "model_mae": 1.3009,
+        "mae_reduction_pct": 29.59,
+        "baseline_rmse": 2.7494,
+        "model_rmse": 1.8833,
+        "rmse_reduction_pct": 31.5
+      },
+      "PCR-CYC-01": {
+        "baseline_mae": 8.2045,
+        "model_mae": 6.0462,
+        "mae_reduction_pct": 26.31,
+        "baseline_rmse": 16.8564,
+        "model_rmse": 11.7526,
+        "rmse_reduction_pct": 30.28
+      }
+    },
+    "top_features": {
+      "avg_tat_min": 0.3031,
+      "is_hema_anz": 0.2933,
+      "stat_avg_tat_min": 0.2191,
+      "tat_lag_1h": 0.0202,
+      "sla_breach_rate": 0.0198,
+      "sample_volume": 0.0191
+    }
+  },
+  "persisted_forecast_rows": 9962,
+  "real_mimic_iv_validation": {
+    "dataset": "MIMIC-IV Clinical Database Demo v2.2 (Beth Israel Deaconess Medical Center)",
+    "raw_labevents_rows": 107727,
+    "clean_labevents_rows": 106073,
+    "total_specimens": 10386,
+    "train_specimens": 7588,
+    "test_specimens": 2798,
+    "unseen_test_patients": 25,
+    "global_baseline_mae_min": 76.94,
+    "dept_priority_baseline_mae_min": 68.66,
+    "xgb_mae_min": 58.3,
+    "mae_reduction_vs_global_pct": 24.23,
+    "mae_reduction_vs_dept_priority_pct": 15.09,
+    "global_baseline_rmse_min": 164.19,
+    "dept_priority_baseline_rmse_min": 154.27,
+    "xgb_rmse_min": 127.65,
+    "top_features": {
+      "max_item_prior_med": 0.3904,
+      "max_item_prior_p75": 0.1382,
+      "mean_item_prior_med": 0.0685,
+      "prio_stat": 0.0614,
+      "prev_spec_tat_filled": 0.0441,
+      "prio_routine": 0.0438
+    },
+    "icu_morning_peak_hour": 6
+  }
+}
