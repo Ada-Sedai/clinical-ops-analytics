@@ -17,11 +17,11 @@ def _get_setting(key: str, default: str = "") -> str:
     """Resolve configuration from OS env / .env first, then Streamlit st.secrets when hosted."""
     val = os.getenv(key)
     if val is not None and val != "":
-        return val
+        return val.strip().strip('"').strip("'")
     try:
         import streamlit as st
         if key in st.secrets:
-            return str(st.secrets[key])
+            return str(st.secrets[key]).strip().strip('"').strip("'")
     except Exception:
         pass
     return default

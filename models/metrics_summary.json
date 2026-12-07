@@ -2,27 +2,27 @@
   "split_timestamp_utc": "2026-11-08 00:00:00+00:00",
   "cold_chain_4h_forecast": {
     "baseline_mae": 0.6678,
-    "model_mae": 0.5982,
-    "mae_reduction_pct": 10.42,
+    "model_mae": 0.5954,
+    "mae_reduction_pct": 10.85,
     "baseline_rmse": 1.0331,
-    "model_rmse": 0.8955,
-    "rmse_reduction_pct": 13.32,
-    "cv_mean_rmse_reduction_pct": 22.46,
+    "model_rmse": 0.8934,
+    "rmse_reduction_pct": 13.52,
+    "cv_mean_rmse_reduction_pct": 22.14,
     "disturbance_subset": {
       "baseline_mae": 0.9966,
-      "model_mae": 0.8654,
-      "mae_reduction_pct": 13.16,
+      "model_mae": 0.8596,
+      "mae_reduction_pct": 13.75,
       "baseline_rmse": 1.3532,
-      "model_rmse": 1.1723,
-      "rmse_reduction_pct": 13.37
+      "model_rmse": 1.1696,
+      "rmse_reduction_pct": 13.56
     },
     "top_features": {
-      "door_seconds_roll_1h": 0.3802,
-      "temp_deviation_c": 0.2105,
-      "roll_offset_6h": 0.0741,
-      "hour_cos": 0.0561,
-      "hour_sin": 0.0516,
-      "roll_offset_2h": 0.0498
+      "door_seconds_roll_1h": 0.3746,
+      "temp_deviation_c": 0.2076,
+      "roll_offset_6h": 0.0856,
+      "hour_sin": 0.0657,
+      "roll_offset_2h": 0.0459,
+      "hour_cos": 0.045
     }
   },
   "cold_chain_anomaly_detection": {
@@ -34,45 +34,45 @@
   },
   "clinical_tat_2h_forecast": {
     "baseline_mae": 7.6041,
-    "model_mae": 5.4012,
-    "mae_reduction_pct": 28.97,
+    "model_mae": 5.4375,
+    "mae_reduction_pct": 28.49,
     "baseline_rmse": 14.7323,
-    "model_rmse": 10.8887,
-    "rmse_reduction_pct": 26.09,
-    "cv_mean_rmse_reduction_pct": 28.67,
+    "model_rmse": 10.8574,
+    "rmse_reduction_pct": 26.3,
+    "cv_mean_rmse_reduction_pct": 28.44,
     "by_analyzer": {
       "CHEM-ANZ-01": {
         "baseline_mae": 12.7602,
-        "model_mae": 8.8566,
-        "mae_reduction_pct": 30.59,
+        "model_mae": 8.7985,
+        "mae_reduction_pct": 31.05,
         "baseline_rmse": 18.9583,
-        "model_rmse": 14.6295,
-        "rmse_reduction_pct": 22.83
+        "model_rmse": 14.3067,
+        "rmse_reduction_pct": 24.54
       },
       "HEMA-ANZ-01": {
         "baseline_mae": 1.8476,
-        "model_mae": 1.3009,
-        "mae_reduction_pct": 29.59,
+        "model_mae": 1.2996,
+        "mae_reduction_pct": 29.66,
         "baseline_rmse": 2.7494,
-        "model_rmse": 1.8833,
-        "rmse_reduction_pct": 31.5
+        "model_rmse": 1.9096,
+        "rmse_reduction_pct": 30.55
       },
       "PCR-CYC-01": {
         "baseline_mae": 8.2045,
-        "model_mae": 6.0462,
-        "mae_reduction_pct": 26.31,
+        "model_mae": 6.2143,
+        "mae_reduction_pct": 24.26,
         "baseline_rmse": 16.8564,
-        "model_rmse": 11.7526,
-        "rmse_reduction_pct": 30.28
+        "model_rmse": 12.0548,
+        "rmse_reduction_pct": 28.49
       }
     },
     "top_features": {
-      "avg_tat_min": 0.3031,
-      "is_hema_anz": 0.2933,
-      "stat_avg_tat_min": 0.2191,
-      "tat_lag_1h": 0.0202,
-      "sla_breach_rate": 0.0198,
-      "sample_volume": 0.0191
+      "avg_tat_min": 0.3206,
+      "is_hema_anz": 0.2777,
+      "stat_avg_tat_min": 0.2123,
+      "is_chem_anz": 0.0229,
+      "sla_breach_rate": 0.0203,
+      "hour_sin": 0.0202
     }
   },
   "persisted_forecast_rows": 9962,

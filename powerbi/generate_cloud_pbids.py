@@ -11,12 +11,15 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
+import os
 from src.config import DATABASE_URL, DB_HOST, DB_NAME, DB_PORT
 
 
 def build_pbids() -> Path:
-    if DATABASE_URL:
-        parsed = urlparse(DATABASE_URL)
+    # Prefer direct/unpooled endpoint for Power BI metadata discovery & cloud scheduled refresh
+    target_url = os.getenv("DATABASE_URL_UNPOOLED") or DATABASE_URL
+    if target_url:
+        parsed = urlparse(target_url.strip().strip('"').strip("'"))
         host = parsed.hostname or DB_HOST
         port = parsed.port or 5432
         dbname = (parsed.path or "").lstrip("/") or DB_NAME

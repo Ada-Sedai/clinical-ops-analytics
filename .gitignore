@@ -6,8 +6,11 @@ __pycache__/
 
 # Local & Streamlit secrets (NEVER commit secrets!)
 .env
+.neon
 .streamlit/secrets.toml
+powerbi/clinical_ops_cloud.pbids
 
 # Raw downloaded external archives (re-downloadable via run_pipeline.py)
 data/
 .DS_Store
+.neon
