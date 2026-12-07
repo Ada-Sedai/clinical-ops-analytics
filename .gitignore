@@ -9,6 +9,7 @@ __pycache__/
 .neon
 .streamlit/secrets.toml
 powerbi/clinical_ops_cloud.pbids
+push_to_github.bat
 
 # Raw downloaded external archives (re-downloadable via run_pipeline.py)
 data/
